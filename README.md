@@ -5,6 +5,7 @@
 This document provides a comprehensive, curated list and analysis of modern code sandboxing solutions. It is designed to help developers, architects, and engineering leaders navigate the complex landscape of secure code execution, from foundational technologies to full-fledged platforms.
 
 ## Table of Contents
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
 
 - [1. Why Secure Code Execution Matters Now](#1-why-secure-code-execution-matters-now)
 - [2. Sandboxing Technologies](#2-sandboxing-technologies)
